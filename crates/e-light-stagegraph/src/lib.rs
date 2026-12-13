@@ -12,4 +12,3 @@ pub use v0::StageV0;
 pub enum Stage {
     V0(StageV0),
 }
-

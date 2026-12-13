@@ -2,7 +2,6 @@ use ordered_hash_map::OrderedHashMap;
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 
-
 /// A physical positioning stage for structured light scanning.
 ///
 /// Describes the shape and kinematics of a stage (turntable, linear
@@ -151,10 +150,14 @@ pub struct Mesh {
     pub scale: f64,
 }
 
-fn one() -> f64 { 1.0 }
+fn one() -> f64 {
+    1.0
+}
 
 /// Supported mesh formats.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize, JsonSchema)]
+#[derive(
+    Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize, JsonSchema,
+)]
 #[serde(rename_all = "snake_case")]
 pub enum MeshFormat {
     Obj,
